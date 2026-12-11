@@ -1,6 +1,6 @@
 ---
-name: Bug report
-about: Report a bug in Flarebot.
+name: Issue
+about: Report an issue
 ---
 
 ## Summary
