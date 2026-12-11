@@ -1,6 +1,6 @@
 ---
-name: Feature request
-about: Suggest a new feature or improvement for Flarebot.
+name: Feature
+about: Request a feature
 ---
 
 ## Summary
